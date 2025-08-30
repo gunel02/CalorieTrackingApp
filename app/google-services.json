@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "498077094781",
+    "project_id": "calorietracker-c2474",
+    "storage_bucket": "calorietracker-c2474.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:498077094781:android:bd0925e782868540a5b214",
+        "android_client_info": {
+          "package_name": "com.example.calorietrackingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBurEAj7LOE8LEQ7Zc_Cf9O2F9YppDHl8U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

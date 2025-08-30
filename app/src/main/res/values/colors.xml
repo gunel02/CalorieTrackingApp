@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+
+
+
+    <color name="dirty_white">#ECECEC</color>
+    <color name="app_background">#222222</color>
+    <color name="gunmetal_color">#33333A</color>
+    <color name="neutral_200">#EDEEF0</color>
+    <color name="black_pearl">#101011</color>
+    <color name="white_10">#30FFFFFF</color>
+    <color name="dark_yellow_color">#FFB300</color>
+    <color name="test">#F5F5F5</color>
+
+
+    <color name="teal_400">#26C6DA</color>
+    <color name="teal_200">#80DEEA</color>
+
+    <color name="teal_50">#E0F2F1</color>
+</resources>

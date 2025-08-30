@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="#F5FAFA"
+    android:fillViewport="true"
+    android:padding="16dp">
+
+  <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/layoutSummary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="20dp"
+        android:background="@drawable/rounded_white_bg">
+
+      <TextView
+          android:id="@+id/tvToday"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="Today"
+          android:textStyle="bold"
+          android:textSize="18sp"
+          android:textColor="@android:color/black"/>
+
+      <FrameLayout
+          android:layout_width="210dp"
+          android:layout_height="210dp"
+          android:layout_marginTop="12dp">
+
+        <com.google.android.material.progressindicator.CircularProgressIndicator
+            android:id="@+id/progressCalories"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:indicatorSize="200dp"
+            app:trackThickness="14dp"
+            app:indicatorDirectionCircular="clockwise"
+            app:indicatorColor="@color/teal_400"
+            app:trackColor="@color/teal_50"
+            android:max="2000"
+            android:progress="0"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:gravity="center">
+
+          <TextView
+              android:id="@+id/tvCalories"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:text="0"
+              android:textStyle="bold"
+              android:textSize="28sp"
+              android:textColor="@android:color/black"/>
+
+          <TextView
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:text="Calories"
+              android:textSize="14sp"
+              android:textColor="@android:color/black"/>
+        </LinearLayout>
+      </FrameLayout>
+
+      <TextView
+          android:id="@+id/tvRemaining"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="0 calories remaining"
+          android:textSize="14sp"
+          android:layout_marginTop="8dp"
+          android:textColor="@android:color/black"/>
+
+      <TextView
+          android:id="@+id/tvFeedback"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="You’re on track! 😌"
+          android:textSize="14sp"
+          android:textColor="@android:color/black"
+          android:layout_marginTop="4dp"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/layoutAddMeal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/rounded_white_bg">
+
+      <TextView
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="Add a Meal"
+          android:textStyle="bold"
+          android:textSize="16sp"
+          android:textColor="@android:color/black"/>
+
+      <EditText
+          android:id="@+id/etFoodName"
+          android:layout_width="match_parent"
+          android:layout_height="48dp"
+          android:layout_marginTop="12dp"
+          android:hint="Food name"
+          android:background="@drawable/rounded_input_bg"
+          android:paddingHorizontal="14dp"
+          android:textColor="@android:color/black"/>
+
+      <EditText
+          android:id="@+id/etWeight"
+          android:layout_width="match_parent"
+          android:layout_height="48dp"
+          android:layout_marginTop="8dp"
+          android:hint="Weight (grams)"
+          android:inputType="number"
+          android:background="@drawable/rounded_input_bg"
+          android:paddingHorizontal="14dp"
+          android:textColor="@android:color/black"/>
+
+      <EditText
+          android:id="@+id/etCalories"
+          android:layout_width="match_parent"
+          android:layout_height="48dp"
+          android:layout_marginTop="8dp"
+          android:hint="Calories (optional)"
+          android:inputType="number"
+          android:background="@drawable/rounded_input_bg"
+          android:paddingHorizontal="14dp"
+          android:textColor="@android:color/black"/>
+
+      <Button
+          android:id="@+id/btnAddMeal"
+          android:layout_width="match_parent"
+          android:layout_height="48dp"
+          android:layout_marginTop="12dp"
+          android:text="Add Food"
+          android:textAllCaps="false"
+          android:backgroundTint="@color/teal_400"
+          android:textColor="@android:color/white"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvMealsHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Meals (Today)"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:textColor="@android:color/black"
+        android:layout_marginTop="16dp"/>
+
+    <TextView
+        android:id="@+id/tvEmptyState"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nothing logged yet. What did you eat today?"
+        android:gravity="center"
+        android:padding="16dp"
+        android:layout_marginTop="8dp"
+        android:visibility="gone"
+        android:background="@drawable/rounded_white_bg"
+        android:textColor="@android:color/black"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvMeals"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clipToPadding="false"
+        android:paddingBottom="16dp"
+        tools:listitem="@layout/item_meal"
+        tools:itemCount="5"
+        android:layout_marginTop="8dp"/>
+
+  </LinearLayout>
+</androidx.core.widget.NestedScrollView>

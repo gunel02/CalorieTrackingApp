@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="@drawable/bg_gradient">
+
+  <TextView
+      android:id="@+id/tvTitle"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:text="You're on your way to your goal"
+      android:textSize="20sp"
+      android:textStyle="bold"
+      android:gravity="center"
+      android:layout_marginBottom="32dp"
+      android:textColor="@android:color/black"/>
+
+  <EditText
+      android:id="@+id/etCurrentWeight"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:hint="Current weight"
+      android:inputType="numberDecimal"
+      android:padding="16dp"
+      android:background="@drawable/rounded_input"
+      android:textColor="@color/black_pearl"
+      android:layout_marginTop="8dp"/>
+
+  <EditText
+      android:id="@+id/etTargetWeight"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:hint="Target weight"
+      android:inputType="numberDecimal"
+      android:padding="16dp"
+      android:background="@drawable/rounded_input"
+      android:textColor="@color/black_pearl"
+      android:layout_marginTop="16dp"/>
+
+  <EditText
+      android:id="@+id/etTargetDate"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:hint="Target date"
+      android:focusable="false"
+      android:clickable="true"
+      android:padding="16dp"
+      android:background="@drawable/rounded_input"
+      android:textColor="@color/black_pearl"
+      android:layout_marginTop="16dp"/>
+
+  <TextView
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:text="Goal type"
+      android:textSize="20sp"
+      android:textStyle="bold"
+      android:layout_marginTop="24dp"
+      android:textColor="@android:color/black"/>
+
+  <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:orientation="horizontal"
+      android:gravity="center"
+      android:layout_marginTop="12dp">
+
+    <Button
+        android:id="@+id/btnLose"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Lose"
+        android:backgroundTint="@color/teal_400"
+        android:textColor="@android:color/white"/>
+
+    <Button
+        android:id="@+id/btnGain"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_weight="1"
+        android:text="Gain"
+        android:backgroundTint="@android:color/white"
+        android:textColor="@android:color/black"/>
+
+    <Button
+        android:id="@+id/btnMaintain"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_weight="1"
+        android:text="Maintain"
+        android:backgroundTint="@android:color/white"
+        android:textColor="@android:color/black"/>
+  </LinearLayout>
+
+  <Button
+      android:id="@+id/btnNext"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:text="Next"
+      android:layout_marginTop="32dp"
+      android:backgroundTint="@color/teal_400"
+      android:textColor="@android:color/white"
+      android:padding="16dp"/>
+</LinearLayout>
